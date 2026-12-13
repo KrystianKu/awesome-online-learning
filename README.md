@@ -33,6 +33,7 @@ Platforms offering structured courses, certifications, and learning programs.
 
 Tools for creating, hosting, and selling online courses.
 
+- [eXeLearning](https://exelearning.net/) — Open-source authoring tool for creating online course content exportable to SCORM and LMS platforms.
 - [Kajabi](https://kajabi.com/) — Platform for building and selling online courses and memberships.
 - [Teachable](https://teachable.com/) — Course creation and monetization platform.
 - [Thinkific](https://www.thinkific.com/) — Platform for creating and delivering online courses.
