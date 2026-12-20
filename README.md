@@ -74,6 +74,7 @@ Platforms focused on programming, technology, and technical skills.
 
 Open-access platforms and resources for free learning materials.
 
+- [DrawMini](https://drawmini.com) - Free Paint style drawing tool in the browser for online learners on Mac, Linux or Chromebook, with no account, no AI, local autosave, layers and PNG export.
 - [Khan Academy](https://www.khanacademy.org/) — Free educational platform covering a wide range of subjects.
 - [MIT OpenCourseWare](https://ocw.mit.edu/) — Free course materials from MIT.
 - [OpenLearn (Open University)](https://www.open.edu/openlearn/) — Free courses and educational resources.
